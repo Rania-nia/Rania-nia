@@ -100,3 +100,22 @@ Sur les 10 avis lus, **les 9 négatifs parlent du même problème** :
 2. **Commander 2 échantillons « heavy duty »** et mesurer la stabilité, la charge et le temps de montage.
 3. **Consulter Keyword Planner** sur « arbre à chat grand chat », « arbre à chat maine coon » et « arbre à chat stable ».
 4. **Vérifier la saisonnalité** avec Google Trends : elle n'a pas été mesurée ici.
+
+## 8. Mise à jour du 27/12/2026 : Petrebels et Bitiba (20 SBC)
+
+| | Petrebels | Bitiba.fr |
+|---|---|---|
+| Visites totales, nov. 2026 (Similarweb) | 164 345 | 204 996 |
+| Part France | 15,55 %, soit ~25 600 visites | 94,33 %, soit ~193 400 visites |
+| Google payant / SEO (tous pays) | 31 % / 25 % | 26 % / 27 % |
+| Social payant (tous pays) | 9,6 % | 0,4 % |
+| Prix vus sur Google Shopping FR | 199 à 629 € (chez des revendeurs) | 36,99 et 98,79 € (zooplus Basics) |
+| Activité | Spécialiste arbres à chat | Animalerie discount généraliste |
+
+**Corrections aux sections précédentes :**
+- §2 « aucun équivalent en France avec du trafic » est **faux** : Petrebels est présent, avec ~25 600 visites françaises/mois.
+- §1 « pas de marque de référence entre 120 et 180 € » reste une **hypothèse**. Maxi Zoo, Truffaut et Jardiland vendent dans cette tranche (118 à 160 €).
+- §1 « aucune marque ne domine la publicité Meta » est **fragile** : Brandsearch ne trouve aucune pub Petrebels, alors que Similarweb lui attribue 9,6 % de social payant. L'index est donc incomplet.
+- §5 « personne ne présente les arbres par poids du chat » n'a **pas été vérifié**.
+
+**Non lu :** les pages des deux sites (bloquées par le réseau de la session), donc leurs garanties, promesses, livraison et prix directs. Aucun chiffre d'affaires n'a été mesuré.
