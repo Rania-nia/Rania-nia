@@ -119,3 +119,29 @@ Sur les 10 avis lus, **les 9 négatifs parlent du même problème** :
 - §5 « personne ne présente les arbres par poids du chat » n'a **pas été vérifié**.
 
 **Non lu :** les pages des deux sites (bloquées par le réseau de la session), donc leurs garanties, promesses, livraison et prix directs. Aucun chiffre d'affaires n'a été mesuré.
+
+## 9. Petrebels en détail (captures du 27/12/2026 + 21 SBC)
+
+**Lu sur les captures du site :**
+- Parklane 131 : 299 €, 28 kg, poteaux de 12 à 20 cm, 42 avis, « plaque de base extra épaisse et stable », livré en kit.
+- Parklane 175 : 379 €, 35 kg. Lodge 107 : 219 € au lieu de 259 €, 25,5 kg, poteaux de 9 cm.
+- France : livraison gratuite dès 99 €, sinon 12,99 €. Délai annoncé : 1 à 4 jours ouvrés. DHL, DPD, transporteurs locaux.
+- Aucun poids de chat ni charge maximale dans le comparateur ; un libellé est resté en allemand (« Anzahl Etagen »).
+
+**Publicité :**
+- Trendtrack, actuel : 216 annonces Google actives, 380 au total. Remplace la conclusion « aucune pub » du §8 (index Brandsearch).
+- Trendtrack, replay Black Friday 2025 (**pas actuel**) : 153 k visites, dont 22,6 % en France (~34 600) ; 53 pubs Meta et 234 Google ; 118 k$ de dépense affichée, période non précisée.
+
+**Avis Trustpilot :** 4,8/5 sur 605 avis. 6 avis lus, dont un à 2/5 titré « Very unstable cat tree » sur un modèle XXL vendu pour grandes races. C'est un seul avis, pas une tendance.
+
+**Conséquences :**
+- « Stable » seul est déjà pris. L'angle devient la **preuve** : charge testée et poids de chat conseillé.
+- Le poids réel (25 à 35 kg) rend l'hypothèse de transport du §6 (35-50 €) optimiste.
+
+**Coût complet maximum** (produit, fret, douane, stockage, livraison). Hypothèses : paiement ~2,5-3 €, retours 6 €, CPC 0,30 €, conversion 1,2 %, soit 25 € de pub par vente :
+
+| Prix TTC | HT | Seuil zéro profit | Pour garder 20 € |
+|---|---|---|---|
+| 149 € | 124,17 € | ~91 € | ~71 € |
+| 179 € | 149,17 € | ~115 € | ~95 € |
+| 199 € | 165,83 € | ~132 € | ~112 € |
