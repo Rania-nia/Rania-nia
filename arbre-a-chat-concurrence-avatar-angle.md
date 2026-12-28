@@ -145,3 +145,6 @@ Sur les 10 avis lus, **les 9 négatifs parlent du même problème** :
 | 149 € | 124,17 € | ~91 € | ~71 € |
 | 179 € | 149,17 € | ~115 € | ~95 € |
 | 199 € | 165,83 € | ~132 € | ~112 € |
+
+## 10. Correction du 28/12/2026
+Griffe d'Amour vend l'essentiel de ses arbres entre 106 et 228 €, et non 60 à 70 €. La tranche 120-180 € n'est donc pas vide en France. Voir `strategie-seo-shopping-maousse.md`.
