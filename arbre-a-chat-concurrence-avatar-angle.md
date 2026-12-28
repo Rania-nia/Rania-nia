@@ -148,3 +148,6 @@ Sur les 10 avis lus, **les 9 négatifs parlent du même problème** :
 
 ## 10. Correction du 28/12/2026
 Griffe d'Amour vend l'essentiel de ses arbres entre 106 et 228 €, et non 60 à 70 €. La tranche 120-180 € n'est donc pas vide en France. Voir `strategie-seo-shopping-maousse.md`.
+
+## Correction du 28/12/2026 : charge testée
+RHRQuality (Pays-Bas) affiche déjà une charge testée (20 kg), un quiz et des pièces détachées. Voir `fournisseurs-ue-arbre-a-chat.md`.

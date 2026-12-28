@@ -57,3 +57,6 @@ Nom proposé : Maousse (« très gros, costaud »). Une recherche web n'a pas tr
 
 ## 7. À remplacer avant l'ouverture
 Produits, prix, mesures, dessins (par de vraies photos), délais, retours, essais de charge, mentions légales et CGV.
+
+## Correction du 28/12/2026 : charge testée
+RHRQuality (Pays-Bas) affiche déjà une charge testée (20 kg), un quiz et des pièces détachées. Voir `fournisseurs-ue-arbre-a-chat.md`.
