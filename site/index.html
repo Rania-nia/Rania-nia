@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Revanche, jeux de salon</title>
+<meta name="claude:search" content="Online shop concept for Revanche, a brand that redesigns chess, dominoes and tic-tac-toe as burgundy linen boxes that sit on a coffee table like art books. Visitors browse product pages, play tic-tac-toe against the house, fill a cart and switch between French, English, German and Spanish. Burgundy, powder pink and vermilion, with large photos.">
+<meta name="description" content="Échecs, dominos et morpion redessinés comme des livres d'art. Un jeu qu'on laisse sur la table basse, avec son carnet pour compter les revanches.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json" id="ld"></script>
+</head>
+<body>
+<a class="skip" href="#boutique" data-t="skip">Aller aux jeux</a>
+<p class="bar" data-t="bar">Livraison offerte dès 69 € · 30 jours pour changer d'avis</p>
+<header>
+  <a class="logo" href="#accueil">REVANCHE</a>
+  <nav aria-label="Menu">
+    <a href="#boutique" data-t="n1">Les jeux</a>
+    <a href="#jouer" data-t="n2">Jouer</a>
+    <a href="#carnet" data-t="n3">Le carnet</a>
+    <a href="#questions" data-t="n4">Questions</a>
+  </nav>
+  <div class="tools">
+    <label class="sr" for="lang">Langue / Language</label>
+    <select id="lang"><option value="fr">FR</option><option value="en">EN</option><option value="de">DE</option><option value="es">ES</option></select>
+    <button id="openCart"><span data-t="cart">Panier</span> <b id="count">0</b></button>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero" id="accueil">
+    <div>
+      <h1 data-t="h1">Le jeu qu'on ne range plus</h1>
+      <p data-t="hp">Échecs, dominos et morpion, redessinés comme des livres d'art. Fermés, ils habillent la table basse. Ouverts, ils lancent la soirée.</p>
+      <p class="acts"><a class="btn" href="#boutique" data-t="hc">Choisir mon jeu</a><a class="lnk" href="#jouer" data-t="hc2">Faire une partie ici</a></p>
+    </div>
+    <img src="img/hero.webp" width="1372" height="1536" alt="Deux amis jouent aux échecs Revanche autour d'une table basse en travertin" fetchpriority="high">
+  </section>
+
+  <section class="band shop" id="boutique">
+    <div class="head"><h2 data-t="sh">Tu connais déjà les règles</h2><p data-t="sp">Trois classiques, une seule collection. Rien à apprendre : on ouvre, on joue.</p></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="band play" id="jouer">
+    <div>
+      <h2 data-t="ph">Bats la maison</h2>
+      <p data-t="pp">Tu as les croix. Aligne-en trois avant nous. Si tu perds, tu sais quoi demander.</p>
+      <div class="score">
+        <div><span data-t="you">Toi</span><i id="sY"></i></div>
+        <div><span data-t="us">La maison</span><i id="sH"></i></div>
+      </div>
+      <p id="say" role="status"></p>
+      <p class="acts"><button class="btn" id="again">Revanche</button><a class="lnk" href="#morpion" data-t="pl">Voir le vrai plateau</a></p>
+    </div>
+    <div id="board" role="group" aria-label="Morpion"></div>
+  </section>
+
+  <section class="note" id="carnet">
+    <img src="img/carnet.webp" width="1200" height="1200" loading="lazy" alt="Carnet rose ouvert avec les scores notés au crayon, à côté d'un roi couché">
+    <div>
+      <h2 data-t="ch">Le carnet n'oublie rien</h2>
+      <p data-t="cp">Dans chaque boîte, un carnet rose. On y note qui a gagné, qui a triché, et qui doit une revanche. Au bout d'un an, c'est lui qu'on relit en premier.</p>
+      <ul>
+        <li data-t="c1">Une page par adversaire</li>
+        <li data-t="c2">Les règles en 5 langues, au dos</li>
+        <li data-t="c3">Un nouveau carnet pour 9 € quand il est plein</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band who">
+    <h2 data-t="wh">C'est pour quelle table ?</h2>
+    <div class="trip">
+      <a href="#coffret"><img src="img/salon.webp" width="1200" height="1200" loading="lazy" alt="Trois boîtes Revanche empilées sur une table basse"><b data-t="w1">Pour un beau salon</b><span data-t="w1p">Trois boîtes empilées comme des livres d'art.</span></a>
+      <a href="#dominos"><img src="img/soiree.webp" width="1200" height="1200" loading="lazy" alt="Des amis jouent aux dominos autour d'un apéritif"><b data-t="w2">Pour les longs apéros</b><span data-t="w2p">Des dominos, des olives, et plus personne sur son téléphone.</span></a>
+      <a href="#morpion"><img src="img/famille.webp" width="1200" height="1200" loading="lazy" alt="Un enfant et un adulte jouent au morpion"><b data-t="w3">Pour jouer avec un enfant</b><span data-t="w3p">Deux minutes la partie. Il va gagner, prépare-toi.</span></a>
+    </div>
+  </section>
+
+  <section class="trio">
+    <div>
+      <h2 data-t="th">Les trois ensemble, 28 € de moins</h2>
+      <p data-t="tp">Échecs, dominos, morpion et trois carnets. Un cadeau dont on n'a pas besoin d'expliquer le mode d'emploi.</p>
+      <p class="price"><b id="tNew"></b> <s id="tOld"></s></p>
+      <p class="acts"><button class="btn" data-add="coffret" data-t="add">Ajouter au panier</button><a class="lnk" href="#coffret" data-t="see">Voir le coffret</a></p>
+    </div>
+    <img src="img/coffret.webp" width="1200" height="1200" loading="lazy" alt="Le coffret Revanche : trois boîtes bordeaux et un carnet rose">
+  </section>
+
+  <section class="band faq" id="questions">
+    <h2 data-t="qh">Avant de commander</h2>
+    <div id="faq"></div>
+  </section>
+
+  <section class="band news">
+    <div><h2 data-t="lh">Le prochain jeu sort bientôt</h2><p data-t="lp">Les inscrits le voient un jour avant tout le monde. Un message par mois, pas plus.</p></div>
+    <form id="form"><label for="mail" data-t="lm">Ton e-mail</label><div><input id="mail" type="email" autocomplete="email" required><button class="btn" data-t="lb">M'inscrire</button></div><p id="ok" role="status"></p></form>
+  </section>
+</main>
+
+<main id="product" hidden></main>
+
+<footer>
+  <a class="logo" href="#accueil">REVANCHE</a>
+  <nav aria-label="Jeux" id="fnav"></nav>
+  <p data-t="demo">Maquette de boutique : visuels créés par IA, prix, dimensions et délais à confirmer avec le fournisseur.</p>
+</footer>
+
+<dialog id="cart" aria-labelledby="ct">
+  <div class="ch"><h2 id="ct" data-t="cart">Panier</h2><button id="closeCart" data-t="close">Fermer</button></div>
+  <div id="free"></div>
+  <div id="lines"></div>
+  <div class="cf"><p><span data-t="total">Total</span><b id="total"></b></p><button class="btn" id="pay" data-t="pay">Commander</button><p id="paid" role="status"></p></div>
+</dialog>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
