@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Quignon, sacs à baguette</title>
+<meta name="claude:search" content="Online shop concept for Quignon, a brand of long striped bags for carrying a whole baguette on the shoulder, with the end sticking out. Visitors pick a bag, build a bakery order in French and hear it spoken, fill a cart and switch between French and English. Cobalt blue, butter yellow and tomato red, with large Paris photos.">
+<meta name="description" content="Le sac long qui porte ta baguette entière à l'épaule, avec un manchon ciré pour le soir. Rayé, torchon ou bleu de travail.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Sofia+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json" id="ld"></script>
+</head>
+<body>
+<a class="skip" href="#boutique" data-t="skip">Aller aux sacs</a>
+<p class="bar" data-t="bar">Deux sacs à baguette : 65 € au lieu de 78 € · Livraison offerte dès 49 €</p>
+<header>
+  <a class="logo" href="#accueil">QUIGNON</a>
+  <nav aria-label="Menu">
+    <a href="#boutique" data-t="n1">Les sacs</a>
+    <a href="#commande" data-t="n2">Commander en français</a>
+    <a href="#soir" data-t="n3">Le soir</a>
+    <a href="#questions" data-t="n4">Questions</a>
+  </nav>
+  <div class="tools">
+    <label class="sr" for="lang">Langue / Language</label>
+    <select id="lang"><option value="fr">FR</option><option value="en">EN</option></select>
+    <button id="openCart"><span data-t="cart">Panier</span> <b id="count">0</b></button>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero" id="accueil">
+    <div>
+      <h1 data-t="h1">Le bout, c'est pour la route</h1>
+      <p data-t="hp">Le quignon, c'est le bout de baguette que tout le monde mange avant d'arriver à la maison. On a dessiné le sac qui le laisse dépasser.</p>
+      <p class="acts"><a class="btn" href="#boutique" data-t="hc">Choisir mon sac</a><a class="lnk" href="#commande" data-t="hc2">Passer commande en français</a></p>
+    </div>
+    <img src="img/hero.webp" width="1400" height="1750" alt="Une femme croque le bout de sa baguette devant une boulangerie bleue, le sac rayé Quignon à l'épaule" fetchpriority="high">
+  </section>
+
+  <section class="band" id="boutique">
+    <div class="head"><h2 data-t="sh">Tu la prends comment ?</h2><p data-t="sp">Trois sacs, trois réponses à la question de la boulangère. La baguette y entre entière, sans la couper en deux.</p></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="band order" id="commande">
+    <div>
+      <h2 data-t="oh">Bonjour, ce sera quoi ?</h2>
+      <p data-t="op">Compose ta commande, on te donne la phrase exacte. À dire avec « bonjour » en premier, toujours.</p>
+      <fieldset><legend data-t="o1">La baguette</legend><div id="bake"></div></fieldset>
+      <fieldset><legend data-t="o2">Et avec ceci ?</legend><div id="extra"></div></fieldset>
+    </div>
+    <div class="ticket">
+      <img id="oimg" src="img/rayee.webp" width="1200" height="1200" alt="">
+      <div>
+        <p id="phrase" lang="fr" aria-live="polite"></p>
+        <p id="phon" lang="en"></p>
+        <p id="reply"></p>
+        <p class="acts"><button class="btn" id="oadd"></button><button class="lnk" id="speak" data-t="listen">Écouter la phrase</button></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="split" id="soir">
+    <img src="img/nuit.webp" width="1200" height="1200" loading="lazy" alt="Deux mains glissent une demi-baguette dans un manchon en coton ciré jaune">
+    <div>
+      <h2 data-t="ch">La journée elle respire, le soir elle se couvre</h2>
+      <dl>
+        <dt data-t="c1">Le matin, le sac en toile</dt><dd data-t="c1p">L'air passe, la croûte ramollit moins vite. Tu l'accroches à l'entrée et tu te sers.</dd>
+        <dt data-t="c2">Le soir, le manchon ciré</dt><dd data-t="c2p">Il est rangé dans le sac. Coton et cire d'abeille, à la taille d'une demi-baguette, pour que la mie sèche moins vite.</dd>
+        <dt data-t="c3">Le lendemain, trois minutes de four</dt><dd data-t="c3p">Un peu d'eau sur la croûte, et le petit-déjeuner est sauvé.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band vow">
+    <h2 data-t="vh">On ne te promet pas sept jours de pain frais</h2>
+    <p data-t="vp">Une baguette se mange le jour même, c'est tout son charme. Notre sac sert à la porter entière, à la poser joliment, et à sauver ce qu'il en reste pour demain.</p>
+  </section>
+
+  <section class="band who">
+    <h2 data-t="wh">Il va où, ton pain ?</h2>
+    <div class="trip">
+      <a href="#bleue"><img src="img/cafe.webp" width="1200" height="1200" loading="lazy" alt="Terrasse de café, croissants dans leur pochette et sac bleu accroché à une chaise"><b data-t="w1">En terrasse</b><span data-t="w1p">Sur le dossier de la chaise, pendant le café.</span></a>
+      <a href="#torchon"><img src="img/entree.webp" width="1200" height="1200" loading="lazy" alt="Sac à bandes rouges suspendu près des clés et d'une veste bleue"><b data-t="w2">Dans l'entrée</b><span data-t="w2p">À côté des clés. Tu ne l'oublies plus.</span></a>
+      <a href="#coffret"><img src="img/coffret.webp" width="1200" height="1200" loading="lazy" alt="Coffret bleu ouvert avec sac rayé, pochette et manchon"><b data-t="w3">Dans une valise</b><span data-t="w3p">Le souvenir de Paris qui sert encore en rentrant.</span></a>
+    </div>
+  </section>
+
+  <section class="split blue">
+    <div>
+      <h2 data-t="th">Le dimanche matin, en boîte</h2>
+      <p data-t="tp">Un sac rayé, son manchon et la pochette à croissants, dans une boîte longue comme une baguette. Il ne manque que la boulangerie.</p>
+      <p class="price"><b id="tNew"></b> <s id="tOld"></s></p>
+      <p class="acts"><button class="btn" data-add="coffret" data-t="add">Ajouter au panier</button><a class="lnk" href="#coffret" data-t="see">Voir le coffret</a></p>
+    </div>
+    <img src="img/coffret.webp" width="1200" height="1200" loading="lazy" alt="Le coffret Bonjour : sac rayé, pochette à croissants et manchon ciré">
+  </section>
+
+  <section class="band faq" id="questions">
+    <h2 data-t="qh">Avant de commander</h2>
+    <div id="faq"></div>
+  </section>
+
+  <section class="band news">
+    <div><h2 data-t="lh">La prochaine fournée</h2><p data-t="lp">Un nouveau motif de temps en temps, en petite série. Les inscrits le voient un jour avant.</p></div>
+    <form id="form"><label for="mail" data-t="lm">Ton e-mail</label><div><input id="mail" type="email" autocomplete="email" required><button class="btn" data-t="lb">M'inscrire</button></div><p id="ok" role="status"></p></form>
+  </section>
+</main>
+
+<main id="product" hidden></main>
+
+<footer>
+  <a class="logo" href="#accueil">QUIGNON</a>
+  <nav aria-label="Sacs" id="fnav"></nav>
+  <p data-t="demo">Maquette de boutique : visuels créés par IA, prix, dimensions, matières, retours et délais à confirmer avec le fournisseur.</p>
+</footer>
+
+<dialog id="cart" aria-labelledby="ct">
+  <div class="ch"><h2 id="ct" data-t="cart">Panier</h2><button id="closeCart" data-t="close">Fermer</button></div>
+  <div id="free"></div>
+  <div id="lines"></div>
+  <div class="cf"><p id="deal"><span data-t="duo">Remise duo</span><b id="off"></b></p><p><span data-t="total">Total</span><b id="total"></b></p><button class="btn" id="pay" data-t="pay">Commander</button><p id="paid" role="status"></p></div>
+</dialog>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
